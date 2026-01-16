@@ -2,7 +2,7 @@
 
 
 
-This repository contains the \*\*Terraform\*\* configuration for the currency data pipeline.
+This repository contains the **Terraform** configuration for the currency data pipeline.
 
 
 
