@@ -1,0 +1,13 @@
+# Terraform State (Must never be public)
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Variables and Secrets
+*.tfvars
+*.tfvars.json
+.env
+
+# Lambda builds
+*.zip
