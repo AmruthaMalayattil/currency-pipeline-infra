@@ -1,4 +1,4 @@
-\# Currency Pipeline Infrastructure (IaC)
+# Currency Pipeline Infrastructure (IaC)
 
 
 
@@ -6,19 +6,19 @@ This repository contains the \*\*Terraform\*\* configuration for the currency da
 
 
 
-\## 🚀 Resources Managed
+## 🚀 Resources Managed
 
-\* \*\*S3 Bucket\*\*: Data Lake storage for raw and processed JSON.
+* **S3 Bucket**: Data Lake storage for raw and processed JSON.
 
-\* \*\*Lambda\*\*: Event-driven Python processor for file transformation.
+* **Lambda**: Event-driven Python processor for file transformation.
 
-\* \*\*IAM\*\*: Least-privilege roles and policies for service communication.
+* **IAM**: Least-privilege roles and policies for service communication.
 
-\* \*\*CloudWatch\*\*: Log groups with 7-day retention for cost optimization.
+* **CloudWatch**: Log groups with 7-day retention for cost optimization.
 
 
 
-\## 🛠️ How to Deploy
+## 🛠️ How to Deploy
 
 1\. Ensure AWS CLI is configured with correct credentials.
 
